@@ -1,0 +1,44 @@
+ body { background-color: #EAF6F6; }
+
+ .register-container {
+max-width: 450px;
+ margin: 50px auto;
+ background: #fff;
+ padding: 30px;
+ border-radius: 10px;
+ box-shadow: 0 0 10px rgba(0,0,0,0.1);
+ text-align: center;
+}
+.btn-custom {
+background-color: #5fa097;
+color: white;
+}
+
+.btn-custom:hover {
+background-color: #45a049;
+}
+
+.login-container {
+max-width: 400px;
+margin: 80px auto;
+background: #fff;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+text-align: center;
+}
+
+.menu-container {
+max-width: 600px;
+margin: 50px auto;
+text-align: center;
+}
+
+.form-container {
+max-width: 500px;
+margin: 50px auto;
+background: #fff;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
